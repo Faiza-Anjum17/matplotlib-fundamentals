@@ -1,4 +1,4 @@
-# Matplotlib Fundamentals — AI/ML Internship Task
+# Matplotlib Fundamentals AI/ML Internship Task
 
 Clean, modular Python scripts practicing data visualization with Matplotlib, NumPy, and Pandas.
 
